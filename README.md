@@ -21,3 +21,7 @@ b'f' : "Flash" protocol. Turns on the led for 150 ms
 b'x' : "Interrupt" protocol. Stops ongoing operations (mainly Flush and Calibration)
 
 The openTime can only be changed in the arduino code for now. It might be worth to implement a signal to alter it with a message.
+
+
+
+!The sliding tray is not original of this project, but a scaled down version of a mechanism found online. Original at https://www.printables.com/model/132253-rack-worm-linear-slide/collections
